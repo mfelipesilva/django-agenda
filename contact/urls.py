@@ -10,4 +10,5 @@ urlpatterns = [
     path('search', views.search, name='search'),
     path('', views.index, name='index'),
     path('contact/create/', views.create, name='create'),
+    path('user/create/', views.register, name='register'),
 ]
