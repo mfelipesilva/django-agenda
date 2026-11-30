@@ -48,6 +48,7 @@ def search(request):
     contacts = Contact.objects \
         .filter(show=True)\
         .filter(
+            Q(id__icontains=search_value) |
             Q(first_name__icontains=search_value) |
             Q(last_name__icontains=search_value) |
             Q(phone__icontains=search_value) |
